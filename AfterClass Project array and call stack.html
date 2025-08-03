@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Array And Call Stack
+        </title>
+    </head>
+    <body>
+        <h1>ARRAY AND CALL STACK </h1>
+        <h2 id="result1"></h2>
+        <h2 id="result2"></h2>
+        <h2 id="write"></h2>
+        <h2 id="write1"></h2>
+        <h2 id="write2"></h2>
+        <h2 id="write3"></h2>
+        <h2 id="write4"></h2>
+        <h2 id="write5"></h2>
+
+        <h2 id="result3"></h2>
+        <h2 id="result4"></h2>
+        <h2 id="result5"></h2>
+        <h2 id="result6"></h2>
+        <h2 id="result7"></h2>
+     
+        <script>
+            var colors =["red","orange","blue","yellow","green"]
+            var drinks = ["coca cola","sprite","7up"]
+
+            document.getElementById("result1").innerHTML= colors
+
+            colors.pop()
+          document.getElementById("result2").innerHTML = colors
+                      document.getElementById("write").innerHTML= "last value is earsed in pop array"
+
+            colors.push("move color")
+                        document.getElementById("result3").innerHTML = colors
+
+
+             document.getElementById("write1").innerHTML = "last value is replaced by given value in push array"
+
+             colors.shift()
+      document.getElementById("result4").innerHTML = colors
+    document.getElementById("write2").innerHTML = "shift array removes the first value"
+
+    colors.unshift("pink")
+      document.getElementById("result5").innerHTML = colors
+     document.getElementById("write3").innerHTML = "unshift array replace the first value with the given value"
+
+     colors.splice(2,2,"golden","silver")
+      document.getElementById("result6").innerHTML = colors
+
+      var mergedArray = colors.concat(drinks)
+     document.getElementById("result7").innerHTML = mergedArray
+
+
+      function first(){
+        console.log("hi i am the first function to be apear")
+        third()
+      }
+
+      function second(){
+        console.log("i am the second function over here")
+      }
+
+     function third() {
+            console.log("i am the third function over here")
+        } 
+
+
+
+
+
+
+
+        </script>
+
+    </body>
+</html>
